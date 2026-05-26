@@ -1,31 +1,129 @@
-.App {
+.app {
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #1e1e1e, #3b3b3b);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.div {
+  width: 350px;
+  margin: 60px auto;
+  background-color: white;
+  padding: 25px;
+  border-radius: 20px;
   text-align: center;
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.3);
+  transition: 0.3s;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.div:hover {
+  transform: scale(1.03);
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.div.curtido {
+  border: 3px solid red;
+  box-shadow: 0px 8px 30px rgba(255, 0, 0, 0.3);
+}
+
+h2 {
+  color: #111;
+  margin-bottom: 20px;
+}
+
+p {
+  font-size: 18px;
+  color: #333;
+  margin: 10px 0;
+}
+
+/* Número grande do contador */
+.numero {
+  font-size: 60px;
+  font-weight: bold;
+  color: #111;
+  margin: 10px 0;
+}
+
+.curtidas {
+  font-size: 22px;
+  font-weight: bold;
+  color: red;
+}
+
+.destaque {
+  color: #cc0000;
+  font-weight: bold;
+}
+
+.mensagem {
+  margin-top: 15px;
+  font-size: 18px;
+  color: #333;
+}
+
+.aviso {
+  font-size: 14px;
+  color: #888;
+  margin-top: 8px;
+}
+
+.carregando {
+  font-size: 22px;
+  color: #888;
+}
+
+/* Input de texto */
+.input-nome {
+  width: 80%;
+  padding: 10px;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  font-size: 16px;
+  text-align: center;
+  outline: none;
+  transition: 0.3s;
+}
+
+.input-nome:focus {
+  border-color: #333;
+}
+
+/* Container dos botões */
+.botoes {
   display: flex;
-  flex-direction: column;
-  align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
+  gap: 10px;
+  margin-top: 20px;
+}
+
+button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 12px;
   color: white;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
 }
 
-.App-link {
-  color: #61dafb;
+button:hover {
+  transform: scale(1.05);
+  opacity: 0.9;
 }
 
-.heart {
-  color: #ff0000;
+.btn-verde {
+  background-color: #2e7d32;
 }
 
-.small {
-  font-size: 0.75rem;
+.btn-vermelho {
+  background-color: #cc0000;
+}
+
+.btn-curtir {
+  background-color: #cc0000;
+  margin-top: 20px;
+}
+
+.btn-expandir {
+  background-color: #333;
 }
